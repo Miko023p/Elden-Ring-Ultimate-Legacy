@@ -1,13 +1,14 @@
 # Elden Ring PS4 Modded Save – Ultimate Legacy (CUSA18581)
-**Partida modificada de Elden Ring para PS4 · 10 personajes de nivel 713 · NG+1 a NG+7**
 
-**10 Level 713 Characters | NG+1 to NG+7 | Shadow of the Erdtree**
+**Descarga gratis la partida guardada de Elden Ring para PS4.** Ultimate Legacy incluye 10 personajes de nivel máximo (713), partidas de NG+1 a NG+7 y equipo de Shadow of the Erdtree. En PS5, usa la versión de PS4 del juego.
 
-🎮 **PlayStation 4 · CUSA18581** · [🇬🇧 English version](#english)
+**Free Elden Ring PS4 save file download.** Choose from 10 max-level characters (level 713) across NG+1 to NG+7, with upgraded weapons and Shadow of the Erdtree gear. On PS5, use the PS4 version of the game.
+
+[English guide](#english) · **PS4 · CUSA18581**
+
+## 📥 [Descargar partida modificada / Download PS4 modded save · CUSA18581](https://github.com/Miko023p/Elden-Ring-Ultimate-Legacy/archive/refs/heads/main.zip)
 
 ![Los diez personajes ante el Trono de Elden](Elden_Ring_Ultimate_Legacy.png)
-
-## 📥 [Descargar todo / Download all · PS4 · CUSA18581](https://github.com/Miko023p/Elden-Ring-Ultimate-Legacy/archive/refs/heads/main.zip)
 
 🇲🇽 **Una descarga, tres partes.** Descomprime el paquete de GitHub. Dentro de la carpeta extraída encontrarás las tres partes del guardado. Déjalas juntas y abre `CUSA18581.zip.001` con 7-Zip para extraer la carpeta `CUSA18581`. También puedes reconstruir el ZIP original con los comandos de abajo. No importes las partes por separado.
 
@@ -174,8 +175,8 @@ Una partida pensada para coleccionistas, amantes del combate, exploradores y ver
 
 <a id="english"></a>
 
-# 👑 ELDEN RING — ULTIMATE LEGACY
-### THE DEFINITIVE MEGA SAVE
+## Elden Ring PS4 save file – Ultimate Legacy
+### Max level characters and Shadow of the Erdtree gear
 **10 Legendary Characters | Shadow of the Erdtree | Level 713**
 
 Choose from ten individually designed characters and explore Elden Ring with the freedom to try a different playstyle whenever you like.
