@@ -1,6 +1,7 @@
-# 👑 ELDEN RING — ULTIMATE LEGACY
-### THE DEFINITIVE MEGA SAVE
-**10 Legendary Characters | Shadow of the Erdtree | Level 713**
+# Elden Ring PS4 Modded Save – Ultimate Legacy (CUSA18581)
+**Partida modificada de Elden Ring para PS4 · 10 personajes de nivel 713 · NG+1 a NG+7**
+
+**10 Level 713 Characters | NG+1 to NG+7 | Shadow of the Erdtree**
 
 🎮 **PlayStation 4 · CUSA18581** · [🇬🇧 English version](#english)
 
